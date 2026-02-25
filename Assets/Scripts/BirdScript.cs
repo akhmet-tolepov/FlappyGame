@@ -2,21 +2,27 @@ using UnityEngine;
 
 public class BirdScript : MonoBehaviour
 {
-    public Rigidbody2D myRigidBody2;
+    public Rigidbody2D myRigidbody;
     public float flapStrength;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    public logicScript logic; 
+    public bool birdIsAlive = true;
+
     void Start()
     {
-
+        logic = GameObject.FindGameObjectWithTag("Logic").GetComponent<logicScript>();
     }
 
-    // Update is called once per frame
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Space) == true)
+        if (Input.GetKeyDown(KeyCode.Space) && birdIsAlive)
         {
-            myRigidBody2.linearVelocity = Vector2.up * flapStrength;
+            myRigidbody.linearVelocity = Vector2.up * flapStrength;
         }
-        
+    }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        logic.gameOver();
+        birdIsAlive = false;
     }
 }

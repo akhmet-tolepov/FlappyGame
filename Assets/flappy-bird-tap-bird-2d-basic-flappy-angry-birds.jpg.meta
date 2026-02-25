@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 199b93fb3de5a402daf02652454ab010
+guid: 2b7e0b3fd040b4456b48872759729a09
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7676210349321894332
-    second: unitytut-cloud_0
+      213: 7608474625090602819
+    second: flappy-bird-tap-bird-2d-basic-flappy-angry-birds_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: unitytut-cloud_0
+      name: flappy-bird-tap-bird-2d-basic-flappy-angry-birds_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 598
-        height: 210
+        width: 800
+        height: 647
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: cb9328474a0678a60800000000000000
-      internalID: 7676210349321894332
+      spriteID: 347491f2c5bb69960800000000000000
+      internalID: 7608474625090602819
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      unitytut-cloud_0: 7676210349321894332
+      flappy-bird-tap-bird-2d-basic-flappy-angry-birds_0: 7608474625090602819
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
